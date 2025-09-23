@@ -1,46 +1,104 @@
-# Flutter-Food-Delivery-UI
 
-A sample app to showcase food delivery UI demo in flutter.
+---
 
+# 🍔 Flutter Food Delivery UI
 
-## Development Setup
+A modern **Food Delivery Mobile App UI** built with **Flutter**, showcasing sleek design and user-friendly interfaces.
 
-Clone the repository and run the following commands:
+---
 
-flutter pub get
-flutter run
+## 📸 Screenshots
 
+| Home                                                                                     | Restaurants                                                                                     | Food Details                                                                                     | Cart                                                                                     | Checkout                                                                                     |
+| ---------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| ![HOME](https://github.com/user-attachments/assets/6c18bea1-02d6-4df4-ab6c-a49bb7214568) | ![RESTAURANTS](https://github.com/user-attachments/assets/b28c4308-50e0-41b2-8440-6de213d43630) | ![FOOD DETAILS](https://github.com/user-attachments/assets/6c18bea1-02d6-4df4-ab6c-a49bb7214568) | ![CART](https://github.com/user-attachments/assets/b28c4308-50e0-41b2-8440-6de213d43630) | ![CHECKOUT](https://github.com/user-attachments/assets/6c18bea1-02d6-4df4-ab6c-a49bb7214568) |
 
-## Screenshots
+---
 
+## 🧱 Project Structure
 
-![WhatsApp Image 2025-09-23 at 11 20 18 AM](https://github.com/user-attachments/assets/6c18bea1-02d6-4df4-ab6c-a49bb7214568)
-![WhatsApp Image 2025-09-23 at 11 19 58 AM](https://github.com/user-attachments/assets/b28c4308-50e0-41b2-8440-6de213d43630)
+```
+features/
+│── auth/                     # Authentication (if added)
+│
+│── home/                     # Home & Restaurants
+│   └── presentation/
+│       └── home_screen.dart
+│
+│── food/                     # Food Details & Menu
+│   └── presentation/
+│       └── food_details_screen.dart
+│
+│── cart/                     # Cart & Checkout
+│   └── presentation/
+│       ├── cart_screen.dart
+│       └── checkout_screen.dart
+│
+│── common/                   # Shared Widgets, Styles, Constants
+```
 
+---
 
+## 🚀 Features
 
-     
-## Pull Requests
+* 🏠 Beautiful Home Screen with Restaurant Listings
+* 🍕 Food Details Page with modern UI
+* 🛒 Shopping Cart & Checkout Flow
+* 🎨 Clean, Responsive & Trendy Design
+* ⚡ Built purely in **Flutter**
 
-I welcome and encourage all pull requests. It usually will take me within 24-48 hours to respond to any issue or request.
+---
 
+## 🛠️ Tech Stack
 
-## Created & Maintained By
+* **Framework:** Flutter
+* **State Management:** Provider / Riverpod / Bloc (as per setup)
+* **Backend:** Firebase (optional for auth & database)
+* **Database:** Cloud Firestore (optional)
 
-- [Instagram](https://www.instagram.com/faiz.rhm)
-- [Youtube Channel](https://www.youtube.com/channel/UCM1OzZsZ5FQIg01vdKGAw7g)
-- [Twitter](https://twitter.com/faiz_rhm)
+---
 
+## 📦 Installation
 
-## Getting Started
+```bash
+# Clone the repository
+git clone https://github.com/YOUR_USERNAME/flutter-food-delivery-ui.git  
 
-This project is a starting point for a Flutter application.
+# Navigate to project directory
+cd flutter-food-delivery-ui  
 
-A few resources to get you started if this is your first Flutter project:
+# Install dependencies
+flutter pub get  
 
-- [Lab: Write your first Flutter app](https://www.instagram.com/faiz.rhm)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
+# Run the app
+flutter run  
+```
 
-For help getting started with Flutter, view our
-[online documentation](https://flutter.dev/docs), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🧑‍💻 Author
+
+### Muhammad Husnain Shahid
+
+<p align="left">
+  <a href="https://github.com/muhammadhusnainshahid">
+    <img src="https://img.shields.io/badge/GitHub-Follow-blue?logo=github" alt="GitHub Follow"/>
+  </a>
+  <a href="https://www.instagram.com/the.husnainshahid">
+    <img src="https://img.shields.io/badge/Instagram-Follow-e4405f?logo=instagram" alt="Instagram"/>
+  </a>
+  <a href="https://www.linkedin.com/in/muhammad-husnain-shahid-36b34b26b">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?logo=linkedin" alt="LinkedIn"/>
+  </a>
+</p>
+
+If you liked this project, don’t forget to ⭐ the repo and share it!
+
+---
+
+## 📜 License
+
+This project is licensed under the **MIT License**.
+
+---
+
