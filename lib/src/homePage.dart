@@ -81,7 +81,7 @@ class _HomePageState extends State<HomePage> {
                       const CategoriesList(),
                       const SizedBox(height: 15),
                       const TitleWithMore(
-                          title: "Near you", size: 18, weight: FontWeight.w500),
+                          title: "Near you and me ", size: 18, weight: FontWeight.w500),
                       const NearBy(),
                     ],
                   ),
